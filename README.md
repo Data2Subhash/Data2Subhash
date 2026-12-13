@@ -28,7 +28,7 @@ Data comes in raw from an app database, payment and ad APIs, Google Analytics an
 </tr>
 </table>
 
-<sub>These run in production at work, so the code stays private. Each repo shares the design: the problem, a hand-drawn architecture sketch, the key decisions and a two-page case study.</sub>
+<p><sub>These run in production at work, so the code stays private. Each repo shares the design: the problem, a hand-drawn architecture sketch, the key decisions and a two-page case study.</sub></p>
 
 ### 🧰 Tools I use
 
