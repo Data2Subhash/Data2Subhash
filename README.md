@@ -13,7 +13,17 @@ I take raw data from an app database, payment and ad APIs, Google Analytics and 
 | [`ga4_email_queue`](https://github.com/Data2Subhash/ga4-email-queue) | Emails didn't match what a learner actually did on the site | Maintain with my team |
 | [`sales_call_insights`](https://github.com/Data2Subhash/sales-call-insights) | Nobody had time to listen to sales calls | Worked on it |
 
-<sub>These run in production at work, so the code stays private. Each repo has the architecture sketch, the key decisions and a two-page case study.</sub>
+<sub>These run in production at work, so the code stays private. Each repo has the key decisions and a two-page case study.</sub>
+
+### On the whiteboard
+
+How each pipeline is built, sketched by hand. Click one to open its repo.
+
+<table>
+<tr><td width="50%" valign="top"><a href="https://github.com/Data2Subhash/checkout-recovery-pipeline"><img src="https://raw.githubusercontent.com/Data2Subhash/checkout-recovery-pipeline/main/assets/architecture.png" alt="Architecture sketch: Checkout Recovery"></a><br><sub><b>Checkout Recovery</b></sub></td><td width="50%" valign="top"><a href="https://github.com/Data2Subhash/learner-lakehouse"><img src="https://raw.githubusercontent.com/Data2Subhash/learner-lakehouse/main/assets/architecture.png" alt="Architecture sketch: Learner Lakehouse"></a><br><sub><b>Learner Lakehouse</b></sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/Data2Subhash/hourly-payments-pipeline"><img src="https://raw.githubusercontent.com/Data2Subhash/hourly-payments-pipeline/main/assets/architecture.png" alt="Architecture sketch: Hourly Payments"></a><br><sub><b>Hourly Payments</b></sub></td><td width="50%" valign="top"><a href="https://github.com/Data2Subhash/ad-spend-meta-google"><img src="https://raw.githubusercontent.com/Data2Subhash/ad-spend-meta-google/main/assets/architecture.png" alt="Architecture sketch: Ad Spend: Meta + Google"></a><br><sub><b>Ad Spend: Meta + Google</b></sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/Data2Subhash/ga4-email-queue"><img src="https://raw.githubusercontent.com/Data2Subhash/ga4-email-queue/main/assets/architecture.png" alt="Architecture sketch: Website Visits to Email Queue"></a><br><sub><b>Website Visits to Email Queue</b></sub></td><td width="50%" valign="top"><a href="https://github.com/Data2Subhash/sales-call-insights"><img src="https://raw.githubusercontent.com/Data2Subhash/sales-call-insights/main/assets/architecture.png" alt="Architecture sketch: Sales Calls to Call-back List"></a><br><sub><b>Sales Calls to Call-back List</b></sub></td></tr>
+</table>
 
 ### How I got here
 
