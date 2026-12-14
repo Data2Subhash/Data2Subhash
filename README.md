@@ -1,36 +1,36 @@
-<img src="assets/banner.png" alt="Hi, I'm Subhash. Data engineer in Hyderabad." width="100%">
+<img src="assets/whoami.svg" alt="SELECT name, role, based_in, stack, learning FROM gold.engineers WHERE github = 'Data2Subhash'; returns Subhash B, Data Engineer, Hyderabad, Fabric · PySpark · SQL · Delta, Databricks" width="100%">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/subhash-bala/"><img src="https://img.shields.io/badge/LinkedIn-Subhash%20B-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://github.com/Data2Subhash/portfolio"><img src="https://img.shields.io/badge/Portfolio-see%20my%20work-23406B?style=for-the-badge" alt="Portfolio"></a>
-</p>
+I take raw data from an app database, payment and ad APIs, Google Analytics and sales calls, and turn it into tables that sales, marketing and product teams use every day. I work on **Microsoft Fabric** with **PySpark**, **SQL** and **Delta Lake**.
 
-### 🛠️ What I do, in one picture
+<img src="assets/pipelines.svg" alt="Six production pipelines: checkout_recovery (hourly), learner_lakehouse (3 schedules), hourly_payments (hourly), ad_spend (daily), ga4_email_queue (daily), sales_call_insights (3 times a day)" width="100%">
 
-<img src="assets/pipeline.svg" alt="Sources flow into bronze, silver and gold tables, then into dashboards that sales, marketing and product use" width="100%">
+| Pipeline | The problem it solves | My part |
+|:---|:---|:---|
+| [`checkout_recovery`](https://github.com/Data2Subhash/checkout-recovery-pipeline) | Learners who reach checkout but don't pay were called from spreadsheets | Built it |
+| [`learner_lakehouse`](https://github.com/Data2Subhash/learner-lakehouse) | Reports couldn't run on the live app database | Built it |
+| [`hourly_payments`](https://github.com/Data2Subhash/hourly-payments-pipeline) | A daily report reached sales too late to call back failed payments | Built it |
+| [`ad_spend`](https://github.com/Data2Subhash/ad-spend-meta-google) | No single view of spend across Meta and Google | Co-built |
+| [`ga4_email_queue`](https://github.com/Data2Subhash/ga4-email-queue) | Emails didn't match what a learner actually did on the site | Maintain with my team |
+| [`sales_call_insights`](https://github.com/Data2Subhash/sales-call-insights) | Nobody had time to listen to sales calls | Worked on it |
 
-Data comes in raw from an app database, payment and ad APIs, Google Analytics and sales calls. I land it, clean it and shape it on **Microsoft Fabric** with **PySpark**, **SQL** and **Delta Lake**, so sales, marketing and product teams can use it every day.
+<sub>These run in production at work, so the code stays private. Each repo has the architecture sketch, the key decisions and a two-page case study.</sub>
 
-### 🚰 Pipelines I've built
+### How I got here
 
-<table>
-<tr>
-<td width="50%"><a href="https://github.com/Data2Subhash/checkout-recovery-pipeline"><img src="assets/pipelines/checkout-recovery-pipeline.png" alt="Checkout Recovery Pipeline"></a></td>
-<td width="50%"><a href="https://github.com/Data2Subhash/learner-lakehouse"><img src="assets/pipelines/learner-lakehouse.png" alt="Learner Lakehouse"></a></td>
-</tr>
-<tr>
-<td><a href="https://github.com/Data2Subhash/hourly-payments-pipeline"><img src="assets/pipelines/hourly-payments-pipeline.png" alt="Hourly Payments Pipeline"></a></td>
-<td><a href="https://github.com/Data2Subhash/ad-spend-meta-google"><img src="assets/pipelines/ad-spend-meta-google.png" alt="Ad Spend: Meta + Google"></a></td>
-</tr>
-<tr>
-<td><a href="https://github.com/Data2Subhash/ga4-email-queue"><img src="assets/pipelines/ga4-email-queue.png" alt="Website Visits to Email Queue"></a></td>
-<td><a href="https://github.com/Data2Subhash/sales-call-insights"><img src="assets/pipelines/sales-call-insights.png" alt="Sales Calls to Call-back List"></a></td>
-</tr>
-</table>
+```console
+$ git log --oneline --graph career
+* 2026-03  (HEAD -> main) Data & Product Analyst @ Codebasics: building Fabric pipelines
+* 2024-08  Junior Data Analyst & Product Associate @ Codebasics
+* 2024-03  Junior Data Analyst @ Deloitte
+* 2023-07  init: Subject Matter Expert, part-time @ Codebasics
+```
 
-<p><sub>These run in production at work, so the code stays private. Each repo shares the design: the problem, a hand-drawn architecture sketch, the key decisions and a two-page case study.</sub></p>
+```console
+$ git checkout -b learning/databricks
+Switched to a new branch 'learning/databricks'
+```
 
-### 🧰 Tools I use
+### Tools
 
 <p>
   <img src="https://img.shields.io/badge/Microsoft%20Fabric-0F6CBD?style=flat-square" alt="Microsoft Fabric">
@@ -45,14 +45,12 @@ Data comes in raw from an app database, payment and ad APIs, Google Analytics an
   <img src="https://img.shields.io/badge/Power%20Automate-0066FF?style=flat-square&logo=powerautomate&logoColor=white" alt="Power Automate">
   <img src="https://img.shields.io/badge/Azure%20Key%20Vault-0078D4?style=flat-square" alt="Azure Key Vault">
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/Learning-Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Learning Databricks">
 </p>
 
-### 🌱 Right now
+### Say hi
 
-- Building Fabric pipelines for learner, payment, ad, web and call data at **Codebasics**
-- Learning **Databricks**
-- Writing up each pipeline as a short case study
+<a href="https://www.linkedin.com/in/subhash-bala/"><img src="https://img.shields.io/badge/LinkedIn-Subhash%20B-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://github.com/Data2Subhash/portfolio"><img src="https://img.shields.io/badge/Portfolio-source-181717?style=flat-square&logo=github&logoColor=white" alt="Portfolio"></a>
 
-<br>
-
-<p align="center"><sub>Thanks for stopping by. A message on LinkedIn reaches me fastest.</sub></p>
+<sub>A message on LinkedIn reaches me fastest.</sub>
