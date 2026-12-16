@@ -61,6 +61,6 @@ Switched to a new branch 'learning/databricks'
 ### Say hi
 
 <a href="https://www.linkedin.com/in/subhash-bala/"><img src="https://img.shields.io/badge/LinkedIn-Subhash%20B-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://github.com/Data2Subhash/portfolio"><img src="https://img.shields.io/badge/Portfolio-source-181717?style=flat-square&logo=github&logoColor=white" alt="Portfolio"></a>
+<a href="https://data2subhash.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-data2subhash.github.io-B5583A?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
 
 <sub>A message on LinkedIn reaches me fastest.</sub>
